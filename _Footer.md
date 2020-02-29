@@ -1,1 +1,1 @@
-`By Software Samurai`
+\- By Software Samurai
