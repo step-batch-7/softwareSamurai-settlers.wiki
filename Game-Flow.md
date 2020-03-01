@@ -1,8 +1,14 @@
 ## Game Flow
 ![gameFlow](https://user-images.githubusercontent.com/58027263/75608838-24f45300-5b29-11ea-955a-65b07bf9f390.jpg)
 
-## Game Setup
+###  Game Setup
 ![gameSetup](https://user-images.githubusercontent.com/58027828/75630792-94df0800-5c13-11ea-8f09-c2a7102fec25.jpg)
 
-## Play Dev. card
+###  Play Dev. card
 ![playdevCards](https://user-images.githubusercontent.com/58027828/75630838-fbfcbc80-5c13-11ea-907c-be7a82b567f9.jpg) 
+
+###  Rolled7 Process
+![rolled7](https://user-images.githubusercontent.com/58027828/75630984-09667680-5c15-11ea-9b56-d41779a24324.jpg)
+
+### Building process
+![buildingProcess](https://user-images.githubusercontent.com/58027828/75631009-4b8fb800-5c15-11ea-98ff-15b1910b12b1.jpg)
