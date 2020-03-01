@@ -24,3 +24,9 @@
 
 ## Catan For Blue Player
 ![catanPageForBlue](https://user-images.githubusercontent.com/58027046/75632135-2f911400-5c1f-11ea-9d61-8f8f3c99505b.jpg)
+
+## PopUp
+### Trading PopUp
+![tradingPopup](https://user-images.githubusercontent.com/58027046/75632165-6ff09200-5c1f-11ea-8cf5-86157299e385.jpg)
+
+### Domestic Trade P
