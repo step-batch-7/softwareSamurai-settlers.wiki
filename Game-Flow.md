@@ -10,5 +10,11 @@
 ###  Rolled7 Process
 ![rolled7](https://user-images.githubusercontent.com/58027828/75630984-09667680-5c15-11ea-9b56-d41779a24324.jpg)
 
-### Building process
+### Building Process
 ![buildingProcess](https://user-images.githubusercontent.com/58027828/75631009-4b8fb800-5c15-11ea-98ff-15b1910b12b1.jpg)
+
+### Maritime Trade 
+![maritimeTrade](https://user-images.githubusercontent.com/58027828/75631044-a9bc9b00-5c15-11ea-9b8a-aa5d0ab43a4c.jpg)
+
+### Domestic Trade
+![domesticTrade](https://user-images.githubusercontent.com/58027828/75631067-cb1d8700-5c15-11ea-8a32-2fd1f66fbe37.jpg)
