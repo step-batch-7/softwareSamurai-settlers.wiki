@@ -26,7 +26,26 @@
 ![catanPageForBlue](https://user-images.githubusercontent.com/58027046/75632135-2f911400-5c1f-11ea-9d61-8f8f3c99505b.jpg)
 
 ## PopUp
-### Trading PopUp
+### Trading
 ![tradingPopup](https://user-images.githubusercontent.com/58027046/75632165-6ff09200-5c1f-11ea-8cf5-86157299e385.jpg)
 
-### Domestic Trade P
+### Domestic Trade
+![domesticTradePopup](https://user-images.githubusercontent.com/58027046/75632173-7ed74480-5c1f-11ea-82d1-7bff0a03b140.jpg)
+
+### Maritime Trade
+![maritimeTradePopup](https://user-images.githubusercontent.com/58027046/75632176-81d23500-5c1f-11ea-99e7-08240088ce6b.jpg)
+
+### Opponent Trade Request
+![opponentTradeReq](https://user-images.githubusercontent.com/58027046/75632168-741caf80-5c1f-11ea-81cd-c1d434f184da.jpg)
+
+### Development Card Actions
+![devCardActions](https://user-images.githubusercontent.com/58027046/75632182-8860ac80-5c1f-11ea-9995-502f280b0bd6.jpg)
+
+### Play Development Card
+![playDevCards](https://user-images.githubusercontent.com/58027046/75632183-8ac30680-5c1f-11ea-806e-c0f456c696a1.jpg)
+
+### Choose Player To Rob
+![playersToRob](https://user-images.githubusercontent.com/58027046/75632177-8565bc00-5c1f-11ea-914c-b09df9bf443e.jpg)
+
+### Discard Cards
+![discardCards](https://user-images.githubusercontent.com/58027046/75632171-7979fa00-5c1f-11ea-810d-698033f8d925.jpg)
