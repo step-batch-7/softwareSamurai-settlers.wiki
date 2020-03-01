@@ -18,3 +18,6 @@
 
 ### Domestic Trade
 ![domesticTrade](https://user-images.githubusercontent.com/58027828/75631067-cb1d8700-5c15-11ea-8a32-2fd1f66fbe37.jpg)
+
+### Robbing Process
+![robbingProcess](https://user-images.githubusercontent.com/58027828/75631104-0ae46e80-5c16-11ea-8203-f688953ad0cd.jpg)
