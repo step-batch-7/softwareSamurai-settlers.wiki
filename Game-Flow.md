@@ -20,4 +20,4 @@
 ![domesticTrade](https://user-images.githubusercontent.com/58027828/75631067-cb1d8700-5c15-11ea-8a32-2fd1f66fbe37.jpg)
 
 ### Robbing Process
-![robbingProcess](https://user-images.githubusercontent.com/58027828/75631104-0ae46e80-5c16-11ea-8203-f688953ad0cd.jpg)
+![robbingProcess (1)](https://user-images.githubusercontent.com/58027828/75645064-9d166200-5c6a-11ea-9dbd-2fadc9b9d35f.jpg)
