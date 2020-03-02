@@ -29,6 +29,8 @@ SoftwareSamurai-settlers/
 │  └─ models/
 ├─ bin/
 │  └─ setup.sh
+├─ lib/
+│  └─ config.js
 ├─ .github/
 │  ├─ commit-template
 │  ├─ pre-push-hook.sh
