@@ -1,5 +1,5 @@
 ## Landing Page
-![homePage](https://user-images.githubusercontent.com/58027046/75632039-25bae100-5c1e-11ea-85fa-33a390b382f6.jpg)
+![homePage](https://user-images.githubusercontent.com/58027046/75646494-d0a7bb00-5c6f-11ea-9483-6fb5e04790dc.jpg)
 
 ## Hosting Game Page
 ![hostPage](https://user-images.githubusercontent.com/58027046/75632059-58fd7000-5c1e-11ea-8684-c83bdf9265fa.jpg)
