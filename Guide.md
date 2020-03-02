@@ -47,6 +47,11 @@ To contribute to our project, Please proceed as follows.
 ```
 
 2. Run setup file from project root directory
-
 ```
 > softwareSamurai-settlers$ bin/setup.sh
+```
+
+3. To run the application 
+```
+> softwareSamurai-settlers$ npm start
+```
