@@ -1,0 +1,57 @@
+## Game Components
+These are some game components you need to know before playing game.
+
+### 1. Game Board :
+There are 19 [terrain](#terrain) hexes(tiles). Each terrain has a number token. There are 9 [harbours](#harbours) around terrains. One robber initially placed in the desert [terrain](#terrain).This game board laid out randomly. The board changes each game.
+
+<h3 id="terrain"> 2. Terrain : </h3>
+Each terrain produces one resource. Each player who has a [settlement](#settlement) on an intersection that borders a terrain hex marked with a number rolled receives one resource card of the hex's type.
+
+<h3 id="build"> 3. Build </h3>
+To build, you must pay specific combinations of resource cards. 
+
+```
+See the following building costs :
+
+* Road : Lumber and Brick.
+* Settlement : Brick, Lumber, Wool and Grain.
+* City : 3 Ores and 2 Grains.
+* Buying [Development Card](#developmentCard) : Ore, Wool and Grain.
+```
+
+<h4 id="road">a) Road : </h4>
+
+A new road must always connect to 1 of your existing roads, settlements or cities. Only one road can be on any given path. 
+
+<h4 id="settlement">b) Settlement : </h4>
+
+Take a special note of the **Distance Rule** You may only build a settlement at an intersection if all three of the adjacent intersections are vacant i.e. none are occupied by any settlement or cities (even yours). Each of your settlements must connect to at least one of your own roads.
+Each settlement is worth one victory point.
+
+<h4 id="city"> c) City : </h4>
+
+You may only establish a city by upgrading one of your settlements. Cities produce twice as many resources as settlements. Each city worth 2 victory points. 
+
+<h4 id="developmentCard"> d) Development Cards : </h4>
+
+There are 3 different kinds of these cards.
+
+* [Knight cards](#knight)
+* [Progress Cards](#progress)
+* [Victory cards](#victory)
+
+## Trade :
+
+You can trade freely in your turn to gain needed resource cards. There are two types of trade.
+
+**Domestic Trade :**
+
+On your turn, you can trade freely resource cards with any of the other players. You can offer which resources you need and what you are willing to trade for them. 
+
+
+Important : _Players may only trade with the player whose turn it is. The other players may not trade among themselves._
+
+**Maritime Trade :**
+You can trade without the other players! During your turn, you can always trade at 4:1 by putting four identical resource cards back in their stack and taking any one resource of your choice for it. If you have a settlements or city in a harbour, you can trade with a bank more favourably at either a 3:1 ratio or, in certain harbours at 2:1
+
+Important : _The 4:1 trade is always possible even if you do not have a settlement on a harbour_ 
