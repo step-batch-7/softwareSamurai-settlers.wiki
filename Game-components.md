@@ -41,7 +41,7 @@ There are 3 different kinds of these cards.
 * [Progress Cards](#progress)
 * [Victory cards](#victory)
 
-## Trade :
+### 3.Trade :
 
 You can trade freely in your turn to gain needed resource cards. There are two types of trade.
 
@@ -55,4 +55,9 @@ Important : _Players may only trade with the player whose turn it is. The other 
 **Maritime Trade :**
 You can trade without the other players! During your turn, you can always trade at 4:1 by putting four identical resource cards back in their stack and taking any one resource of your choice for it. If you have a settlements or city in a harbour, you can trade with a bank more favourably at either a 3:1 ratio or, in certain harbours at 2:1
 
-Important : _The 4:1 trade is always possible even if you do not have a settlement on a harbour_ 
+Important : _The 4:1 trade is always possible even if you do not have a settlement on a harbour._ 
+
+### Robber : 
+
+The robber begins the game in the desert. It is moved only by rolling a **7** or playing a [knight card](#knightCard). If a robber is moved to any of terrain, he prevents that terrain from producing resources.Players 
+with settlements and/or cities adjacent to the target terrain receives no resources as long as the robber is in the terrain.
