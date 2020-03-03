@@ -5,6 +5,7 @@ These are some game components you need to know before playing game.
 There are 19 [terrain](#terrain) hexes(tiles). Each terrain has a number token. There are 9 [harbours](#harbours) around terrains. One robber initially placed in the desert [terrain](#terrain).This game board laid out randomly. The board changes each game.
 
 <h3 id="terrain"> 2. Terrain : </h3>
+
 Each terrain produces one resource. Each player who has a [settlement](#settlement) on an intersection that borders a terrain hex marked with a number rolled receives one resource card of the hex's type.
 
 <h3 id="build"> 3. Build </h3>
