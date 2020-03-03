@@ -85,7 +85,7 @@ If you play a knight card, you must immediately move the robber. See a [rolling 
 
 <h4 id="progress"> b) Progress Cards </h4>
 
-If you play a progress card. Follow its instructions. Then the card is removed from the game.
+If you play a progress card. Follow the instruction to play. Then that progress card is removed from your dev. card list.
 
 <h4 id="victory"> c) Victory Point Cards </h4>
 
