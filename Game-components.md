@@ -59,5 +59,8 @@ Important : _The 4:1 trade is always possible even if you do not have a settleme
 
 ### Robber : 
 
-The robber begins the game in the desert. It is moved only by rolling a **7** or playing a [knight card](#knightCard). If a robber is moved to any of terrain, he prevents that terrain from producing resources.Players 
+The robber begins the game in the desert. It is moved only by rolling a **7** or playing a [knight card](#knightCard). If a robber is moved to any terrain, he prevents that terrain from producing resources. Players 
 with settlements and/or cities adjacent to the target terrain receives no resources as long as the robber is in the terrain.
+
+### Resource Card :
+
