@@ -3,4 +3,9 @@ Your goal is to settle on Catan, and expand your territory until it becomes the 
 
 To read more about game components [click here](https://github.com/step-batch-7/softwareSamurai-settlers/wiki/Game-components)
 
-1. You begin with 2 settlements and 2 roads. Each settlement is worth 1 victory point.
+1. You begin with 2 settlements and 2 roads. Each settlement is worth 1 victory point.You therefore start game with two victory points.The first player to acquire 10 victory points on his/her turn wins the game.
+
+2. To gain more victory points, you must build new roads and  settlements and upgrade your settlements to cities. For building these you need to acquire resources.
+
+3. _How do you acquire resources It's simple.?_  Each turn  turn, 2 dice are rolled to determine which terrain
+ produce resources. Each terrain is marked with a round number token. If, for example, a “10” is rolled, all terrain with a “10” number token produce resources—in the illustration on the right, those terrain hexes are a mountains hex (ore) and a hills hex (brick)
