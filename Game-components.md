@@ -82,11 +82,11 @@ There are 3 different kind of development cards
 
 If you play a knight card, you must move immediately move the robber. See a [rolling a **7**](#rolling7).
 
-<h4> b) Progress Cards </h4>
+<h4 id="progress"> b) Progress Cards </h4>
 
 If you play a progress card. Follow its instructions. Then the card is removed from the game.
 
-<h4> c) Victory Point Cards </h4>
+<h4 id="victory"> c) Victory Point Cards </h4>
 
 If you have victory card, you will gain one victory that is revealed at the end of the game. 
 
