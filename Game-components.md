@@ -95,7 +95,7 @@ If you have a victory card, you will gain one victory point that is revealed at 
 
 **a) Longest Road :**
 
-The first player to build the continuous road (not counting forks) of at least five road segments receives this special card. If another player succeeds in building a longer road than the one created by the current owner of the longest road card, he immediately takes the special cards and its two victory points.
+The first player to build the continuous road (not counting forks) of at least five road segments receives this special card. If another player succeeds in building a longer road than the one created previously, the succeeder immediately takes the special card and gets two victory points.
 
 **b) Largest Army :** 
 
