@@ -67,9 +67,9 @@ with settlements and/or cities adjacent to the target terrain receives no resour
 There are 5 different types of resources.
 
 ```
-Brick (from hills)
-Grain (from fields)
-Lumber (from forests)
+Brick (from hill)
+Grain (from field)
+Lumber (from forest)
 Ore (from mountain)
 Wool(from pasture)
 ```
