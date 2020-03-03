@@ -1,7 +1,7 @@
 ## Objective
 Your goal is to settle on Catan, and expand your territory until it becomes the largest and most glorious in Catan. 
 
-Important : _While reading steps refer [the image](#example)_
+Important : _While reading the steps refer [the image](#example)_
 
 To read more about game components [click here](https://github.com/step-batch-7/softwareSamurai-settlers/wiki/Game-components)
 
