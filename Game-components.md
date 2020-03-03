@@ -89,7 +89,7 @@ If you play a progress card. Follow the instruction to play. Then that progress 
 
 <h4 id="victory"> c) Victory Point Cards </h4>
 
-If you have victory card, you will gain one victory that is revealed at the end of the game. 
+If you have a victory card, you will gain one victory point that is revealed at the end of the game. 
 
 ### 7. Special Cards :
 
