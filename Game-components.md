@@ -93,11 +93,11 @@ If you have victory card, you will gain one victory that is revealed at the end 
 
 ### 7. Special Cards :
 
-**Longest Road :**
+**a) Longest Road :**
 
 The first player to build the continuous road (not counting forks) of at least five road segments receives this special card. If another player succeeds in building a longer road than the one created by the current owner of the longest road card, he immediately takes the special cards and its two victory points.
 
-**Largest Army :** 
+**b) Largest Army :** 
 
 The first player 3 knight cards receives this special card. If another player has played more knight cards than the current holder of this card, he immediately receives this special card and its two victory points. 
 
