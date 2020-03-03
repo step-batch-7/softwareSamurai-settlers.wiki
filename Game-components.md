@@ -99,7 +99,7 @@ The first player to build the continuous road (not counting forks) of at least f
 
 **b) Largest Army :** 
 
-The first player 3 knight cards receives this special card. If another player has played more knight cards than the current holder of this card, he immediately receives this special card and its two victory points. 
+The first player who played 3 knight cards receives this special card. If another player has played more knight cards than the current holder of this card, he immediately receives this special card and gets two victory points. 
 
 <h3 id="rolling7"> 8. Rolling a 7 </h4>
 
