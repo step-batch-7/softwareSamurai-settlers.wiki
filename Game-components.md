@@ -45,14 +45,14 @@ There are 3 different kinds of these cards.
 
 You can trade freely in your turn to gain needed resource cards. There are two types of trade.
 
-**Domestic Trade :**
+**a) Domestic Trade :**
 
 On your turn, you can trade freely resource cards with any of the other players. You can offer which resources you need and what you are willing to trade for them. 
 
 
 Important : _Players may only trade with the player whose turn it is. The other players may not trade among themselves._
 
-**[Maritime Trade](maritimeTrade) :**
+<h4 id="maritimeTrade">b) Maritime Trade]maritimeTrade :</h4>
 
 You can trade without the other players! During your turn, you can always trade at 4:1 by putting four identical resource cards back in their stack and taking any one resource of your choice for it. If you have a settlements or city in a harbour, you can trade with a bank more favourably at either a 3:1 ratio or, in certain harbours at 2:1
 
