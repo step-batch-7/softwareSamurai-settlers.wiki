@@ -2,7 +2,7 @@
 These are some game components you need to know before playing game.
 
 ### 1. Game Board :
-There are 19 [terrain](#terrain) hexes(tiles). Each terrain has a number token. There are 9 [harbours](#harbours) around terrains. One robber initially placed in the desert [terrain](#terrain).This game board laid out randomly. The board changes each game.
+There are 19 [terrain](#terrain) hexes(tiles). Each terrain has a number token. There are 9 [harbours](#maritimeTrade) around terrains. One robber initially placed in the desert [terrain](#terrain).This game board laid out randomly. The board changes each game.
 
 <h3 id="terrain"> 2. Terrain : </h3>
 
@@ -52,7 +52,7 @@ On your turn, you can trade freely resource cards with any of the other players.
 
 Important : _Players may only trade with the player whose turn it is. The other players may not trade among themselves._
 
-**Maritime Trade :**
+**[Maritime Trade](maritimeTrade) :**
 
 You can trade without the other players! During your turn, you can always trade at 4:1 by putting four identical resource cards back in their stack and taking any one resource of your choice for it. If you have a settlements or city in a harbour, you can trade with a bank more favourably at either a 3:1 ratio or, in certain harbours at 2:1
 
