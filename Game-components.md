@@ -63,4 +63,8 @@ The robber begins the game in the desert. It is moved only by rolling a **7** or
 with settlements and/or cities adjacent to the target terrain receives no resources as long as the robber is in the terrain.
 
 ### Resource Card :
+There are 5 different types of resources.
 
+```
+Grain(from fields)
+Wool(from )
