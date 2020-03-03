@@ -9,3 +9,5 @@ To read more about game components [click here](https://github.com/step-batch-7/
 
 3. _How do you acquire resources It's simple.?_  Each turn  turn, 2 dice are rolled to determine which terrain
  produce resources. Each terrain is marked with a round number token. If, for example, a “10” is rolled, all terrain with a “10” number token produce resources—in the illustration on the right, those terrain hexes are a mountains hex (ore) and a hills hex (brick)
+
+<img width="612" alt="Screen Shot 2020-03-03 at 2 36 25 PM" src="https://user-images.githubusercontent.com/58026823/75760382-33c34b80-5d5d-11ea-94d8-a11785866eb2.png">
