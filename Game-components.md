@@ -81,7 +81,7 @@ There are 3 different kind of development cards
 
 <h4 id="knight"> a) Knight Cards </h4>
 
-If you play a knight card, you must move immediately move the robber. See a [rolling a **7**](#rolling7).
+If you play a knight card, you must immediately move the robber. See a [rolling a **7**](#rolling7).
 
 <h4 id="progress"> b) Progress Cards </h4>
 
