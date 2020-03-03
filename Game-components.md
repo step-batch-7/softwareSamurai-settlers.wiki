@@ -79,7 +79,7 @@ You receive these cards as income from the resource production of these terrains
 
 There are 3 different kind of development cards
 
-<h4 id="knightCard"> a) Knight Cards </h4>
+<h4 id="knight"> a) Knight Cards </h4>
 
 If you play a knight card, you must move immediately move the robber. See a [rolling a **7**](#rolling7).
 
