@@ -105,6 +105,6 @@ The first player who played 3 knight cards receives this special card. If anothe
 
 if you roll 7, no one receives any resources. Instead, every player who has more than 7 resource cards must select half rounded down of his resource cards and return them to the bank. 
 
-1. You must move the robber to another terrain. 
-2. then you steal one random resource card from an opponent who has a settlement or city adjacent to the target terrain.
+1. The player who rolled 7 must move the robber to another terrain. 
+2. The player has to steal one random resource card from an opponent who has a settlement or city adjacent around the target terrain.
 
