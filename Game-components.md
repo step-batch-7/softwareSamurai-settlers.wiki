@@ -57,12 +57,12 @@ You can trade without the other players! During your turn, you can always trade 
 
 Important : _The 4:1 trade is always possible even if you do not have a settlement on a harbour._ 
 
-### Robber : 
+### 4. Robber : 
 
-The robber begins the game in the desert. It is moved only by rolling a **7** or playing a [knight card](#knightCard). If a robber is moved to any terrain, it prevents that terrain from production. Players 
+The robber begins the game in the desert. It is moved only by [rolling a **7**](#rolling7) or playing a [knight card](#knightCard). If a robber is moved to any terrain, it prevents that terrain from production. Players 
 with settlements and/or cities adjacent to the target terrain receives no resources as long as the robber is in the terrain.
 
-### Resource Card :
+### 5. Resource Card :
 There are 5 different types of resources.
 
 ```
@@ -72,3 +72,20 @@ Lumber (from forests)
 Ore (from mountain)
 Wool(from pasture)
 ```
+You receive these cards as income from the resource production of these terrains. Resource production is determined by the dice roll at the beginning of each turn.
+
+<h3 id="developmentCard"> 6. Development Cards </h4> 
+
+There are 3 different kind of development cards
+
+<h4 id="knightCard"> a) Knight Cards </h4>
+
+If you play a knight card, you must move immediately move the robber. See a [rolling a **7**](#rolling7).
+
+<h4> b) Progress Cards </h4>
+
+If you play a progress card. Follow its instructions. Then the card is removed from the game.
+
+<h4> c) Victory Point Cards </h4>
+
+If you have victory card, you will gain one victory that is revealed at the end of the game. 
