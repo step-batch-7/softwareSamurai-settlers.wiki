@@ -6,7 +6,7 @@ There are 19 [terrain](#terrain) hexes(tiles). Each terrain has a number token. 
 
 <h3 id="terrain"> 2. Terrain : </h3>
 
-Each terrain produces one resource. Each player who has a [settlement](#settlement) on an intersection that borders a terrain hex marked with a number rolled receives one resource card of the hex's type.
+Each terrain produces one resource. Each player who has a [settlement](#settlement)around the terrain hex marked with a number rolled receives one resource card of the hex's type.
 
 <h3 id="build"> 3. Build </h3>
 To build, you must pay specific combinations of resource cards. 
