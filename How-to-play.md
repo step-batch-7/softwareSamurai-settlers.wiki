@@ -14,4 +14,5 @@ To read more about game components [click here](https://github.com/step-batch-7/
 
 4. You only collect resources if you own a settlement or city bordering these terrain hexes. In the illustration, the red settlement [A] borders the “10” mountains and orange settlement [B] borders the “10” hills. If a “10” is rolled, the red player receives 1 ore card and the orange player receives 1 brick card.
 
-<img width="612" id="1234"  src="https://user-images.githubusercontent.com/58026823/75760382-33c34b80-5d5d-11ea-94d8-a11785866eb2.png">
+<h4 id="1234"> Example game </h4>
+<img width="612"  src="https://user-images.githubusercontent.com/58026823/75760382-33c34b80-5d5d-11ea-94d8-a11785866eb2.png">
