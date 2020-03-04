@@ -39,6 +39,7 @@ SoftwareSamurai-settlers/
 │  ├─ integration/
 │  └─ unit/
 ├─ templates/
+│  └─ *.html
 ├─ .gitignore
 ├─ .eslintrc
 ├─ README.md
