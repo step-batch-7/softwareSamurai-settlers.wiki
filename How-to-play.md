@@ -11,7 +11,7 @@ To read more about game components [click here](https://github.com/step-batch-7/
 
 2. To gain more victory points, you must build new roads and  settlements and upgrade your settlements to cities. For building these you need to acquire resources.
 
-<img width="612"  src="https://user-images.githubusercontent.com/58026823/75760382-33c34b80-5d5d-11ea-94d8-a11785866eb2.png">
+<img width="612"  style="margin=10px" src="https://user-images.githubusercontent.com/58026823/75760382-33c34b80-5d5d-11ea-94d8-a11785866eb2.png">
 
 3. _How do you acquire resources It's simple.?_  Each turn  turn, 2 dice are rolled to determine which terrain
  produce resources. Each terrain is marked with a round number token. If, for example, a “10” is rolled, all terrain with a “10” number token produce resources—in the illustration on the right, those terrain hexes are a mountains hex (ore) and a hills hex (brick)
