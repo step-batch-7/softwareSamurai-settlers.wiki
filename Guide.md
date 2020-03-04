@@ -22,6 +22,7 @@ Welcome, we are happy to see you here. We request you to read all the guidelines
 SoftwareSamurai-settlers/
 ├─ public/
 │  ├─ css/
+│  ├─ assets/
 │  ├─ js/
 │  └─ *.html
 ├─ src/
