@@ -29,8 +29,6 @@ SoftwareSamurai-settlers/
 │  └─ models/
 ├─ bin/
 │  └─ setup.sh
-├─ lib/
-│  └─ config.js
 ├─ .github/
 │  ├─ commit-template
 │  ├─ pre-push-hook.sh
@@ -44,8 +42,7 @@ SoftwareSamurai-settlers/
 ├─ README.md
 ├─ package.json
 ├─ package-lock.json
-├─ server.js
-└─ config.js
+└─ server.js
 ```
 
 <h4 id="setupForDevelopment"> Setup for development </h4>
