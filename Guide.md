@@ -27,6 +27,7 @@ SoftwareSamurai-settlers/
 │  └─ *.html
 ├─ src/
 │  ├─ handlers/
+│  ├─ app.js
 │  └─ models/
 ├─ bin/
 │  └─ setup.sh
