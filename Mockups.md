@@ -10,8 +10,7 @@
 ## Waiting Page
 ![lobbyPage](https://user-images.githubusercontent.com/58027046/75632076-ad085480-5c1e-11ea-9305-3917b2c71ab0.jpg)
 
-
-<h2 id="catan-page">Catan Page</h2>
+## Catan Page
 ![catanPage](https://user-images.githubusercontent.com/58027046/75632086-c90bf600-5c1e-11ea-86d4-e20024a6e190.jpg)
 
 ## Catan For Red Player
